@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 490" width="1440" height="490" role="img" aria-labelledby="title desc">
+<title id="title">Roblox × Blender Pro</title><desc id="desc">AI-Assisted Game Development Toolkit. Python, Luau, Blender, AI Skills.</desc>
+<defs><radialGradient id="bg" cx="50%" cy="32%" r="80%"><stop stop-color="#14171d"/><stop offset="1" stop-color="#090b0e"/></radialGradient></defs>
+<rect width="1440" height="490" rx="22" fill="url(#bg)"/>
+<g transform="translate(567 107) rotate(14)"><path fill="#f6f7f8" fill-rule="evenodd" d="M-46-46H46V46H-46Z M-13-13H13V13H-13Z"/></g>
+<path d="M701 91l38 38m0-38l-38 38" stroke="#858b94" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(858 107)"><path d="M-19-48Q-25-53-31-48Q-37-42-30-36L-8-17H-70Q-80-17-82-8Q-84 3-71 3H-38L-98 53Q-107 62-97 70Q-91 74-83 68L-39 31A54 44 0 1 0 45-8Z" fill="#f5792a" transform="scale(.85) translate(19 -9)"/><ellipse cx="12" cy="12" rx="35" ry="27" fill="#fff"/><ellipse cx="12" cy="12" rx="25" ry="19" fill="#1769ba"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><text x="720" y="241" fill="#f5f6f8" font-size="62" font-weight="700" letter-spacing="1.5">ROBLOX × BLENDER</text>
+<path d="M532 290h100m176 0h100" stroke="#444850" stroke-width="1.5"/><text x="725" y="302" fill="#f5792a" font-size="33" font-weight="700" letter-spacing="10">PRO</text>
+<text x="720" y="356" fill="#a9afb8" font-size="27">AI-Assisted Game Development Toolkit</text>
+<g fill="#171b21" stroke="#383e47"><rect x="397" y="391" width="150" height="52" rx="13"/><rect x="563" y="391" width="140" height="52" rx="13"/><rect x="719" y="391" width="158" height="52" rx="13"/><rect x="893" y="391" width="150" height="52" rx="13"/></g>
+<g fill="#e4e7ec" font-size="22"><text x="472" y="424">Python</text><text x="633" y="424">Luau</text><text x="798" y="424">Blender</text><text x="968" y="424">AI Skills</text></g></g></svg>
