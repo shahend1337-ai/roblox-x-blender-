@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Roblox × Blender Pro — AI-Assisted Game Development Toolkit" width="100%">
+</p>
+
 # Roblox × Blender Pro
 
 **AI-assisted development toolkit for Roblox creators.**
