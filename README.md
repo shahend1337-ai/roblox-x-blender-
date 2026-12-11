@@ -23,6 +23,10 @@ Roblox X Blender Pro is a Blender-to-Roblox workflow and AI agent skill hosted o
 
 Blender → Validation → Export → Roblox Studio → Game Development → Testing
 
+## Quick Start
+
+Read the [Setup Guide](SETUP_GUIDE.md) for installation, Blender export, Rojo setup and offline checks. See the [Changelog](CHANGELOG.md) for the planned initial alpha release.
+
 ## Downloads
 
 - [AI Agent Skill](SKILL.md)
@@ -44,7 +48,7 @@ The original ZIP is retained for convenience. The source files above are extract
 
 ## Roadmap
 
-- [ ] Complete installation documentation
+- [x] Initial installation documentation
 - [ ] Automated validation tests
 - [ ] Character and environment examples
 - [ ] Performance benchmarks
