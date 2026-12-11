@@ -2,11 +2,11 @@
   <img src="assets/banner.svg" alt="Roblox × Blender Pro — AI-Assisted Game Development Toolkit" width="100%">
 </p>
 
-# Roblox × Blender Pro
+# Roblox X Blender Pro
 
-**AI-assisted development toolkit for Roblox creators.**
+**Roblox × Blender — AI-assisted game development toolkit for Roblox Studio.**
 
-A unified workflow connecting Blender, Roblox Studio, and AI coding agents to streamline 3D asset preparation and game development.
+Roblox X Blender Pro is a Blender-to-Roblox workflow and AI agent skill hosted on GitHub. It combines Python tools for 3D mesh and rig validation, FBX/GLB export, Roblox Open Cloud asset uploads, and a Rojo/Luau game template for AI-assisted game development. The repository includes source code, documentation, tests, and a downloadable ZIP package.
 
 ## Core Features
 
