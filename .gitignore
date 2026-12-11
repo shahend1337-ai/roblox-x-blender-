@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+sourcemap.json
+*.rbxl
+*.rbxlx
+*.blend1
+export/
+.env

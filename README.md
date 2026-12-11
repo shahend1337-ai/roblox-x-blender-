@@ -25,8 +25,22 @@ Blender → Validation → Export → Roblox Studio → Game Development → Tes
 
 ## Downloads
 
-- [AI Agent Skill](https://github.com/shahend1337-ai/roblox-x-blender-/blob/main/roblox-blender-pro.skill)
+- [AI Agent Skill](SKILL.md)
 - [Development Toolkit](https://github.com/shahend1337-ai/roblox-x-blender-/blob/main/roblox-blender-pro-github.zip)
+
+## Repository Structure
+
+| Path | Contents |
+|---|---|
+| [SKILL.md](SKILL.md) | AI agent instructions |
+| [references/](references/) | Game design, Blender pipeline, rigging, Luau and QA guides |
+| [scripts/blender/](scripts/blender/) | Blender validation and export scripts |
+| [scripts/tools/](scripts/tools/) | Open Cloud upload and development utilities |
+| [scripts/tests/](scripts/tests/) | Included test scripts |
+| [assets/rojo-template/](assets/rojo-template/) | Rojo project template with Luau modules |
+| [docs/](docs/) | Original package documentation |
+
+The original ZIP is retained for convenience. The source files above are extracted from that package. Tests are included, but their execution has not been verified here.
 
 ## Roadmap
 
